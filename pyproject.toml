@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ctf-solving-agent"
+version = "0.1.0"
+description = "Safety-first orchestration primitives for an authorized CTF solving agent"
+requires-python = ">=3.11"
+dependencies = ["langgraph>=1.0,<2", "pydantic>=2.7,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "ruff>=0.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ctf_agent"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+markers = ["integration: requires a working Docker daemon"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+# Windows bind mounts can appear executable inside Linux containers.
+ignore = ["EXE002"]

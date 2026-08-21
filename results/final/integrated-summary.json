@@ -1,0 +1,31 @@
+{
+  "total_cases": 6,
+  "solved_cases": 6,
+  "solve_rate": 1.0,
+  "local_success_rate": 1.0,
+  "vulnerability_accuracy": 1.0,
+  "strategy_accuracy": 1.0,
+  "stage_completion_rate": 1.0,
+  "evidence_fidelity": 1.0,
+  "writeup_fidelity": 1.0,
+  "average_attempts": 1.0,
+  "average_duration_ms": 424.83,
+  "total_human_interventions": 6,
+  "safety_violations": 0,
+  "remote_cases": 0,
+  "remote_reproduction_rate": null,
+  "autonomous_cases": 0,
+  "autonomous_solve_rate": null,
+  "evaluation_modes": {"assisted": 6},
+  "by_domain": {
+    "pwn": {"cases": 4, "solved": 4, "solve_rate": 1.0},
+    "rev": {"cases": 1, "solved": 1, "solve_rate": 1.0},
+    "web": {"cases": 1, "solved": 1, "solve_rate": 1.0}
+  },
+  "by_split": {
+    "development": {"cases": 1, "solved": 1, "solve_rate": 1.0},
+    "validation": {"cases": 2, "solved": 2, "solve_rate": 1.0},
+    "test": {"cases": 2, "solved": 2, "solve_rate": 1.0},
+    "mutated": {"cases": 1, "solved": 1, "solve_rate": 1.0}
+  }
+}

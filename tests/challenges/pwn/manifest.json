@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "dev-ret2win",
+      "split": "development",
+      "source": "dev/ret2win.c",
+      "challenge_type": "stack_buffer_overflow",
+      "compiler_flags": ["-O0", "-fno-stack-protector", "-no-pie", "-Wl,-z,relro", "-Wl,-z,noexecstack"],
+      "expected_strategy": "ret2win",
+      "expected_offset": 72,
+      "expected_symbols": ["win", "__isoc99_scanf"],
+      "expected_protections": {"pie": false, "nx": true, "canary": false, "relro": "partial"},
+      "success_marker": "LOCAL_SUCCESS:dev-ret2win"
+    },
+    {
+      "case_id": "validation-format",
+      "split": "validation",
+      "source": "validation/format_string.c",
+      "challenge_type": "format_string",
+      "compiler_flags": ["-O0", "-fno-stack-protector", "-no-pie", "-Wl,-z,relro", "-Wl,-z,noexecstack"],
+      "expected_strategy": "format_string_write",
+      "expected_offset": null,
+      "expected_symbols": ["printf", "fgets", "authenticated"],
+      "expected_protections": {"pie": false, "nx": true, "canary": false, "relro": "partial"},
+      "success_marker": "LOCAL_SUCCESS:validation-format-write"
+    },
+    {
+      "case_id": "test-ret2win-renamed",
+      "split": "test",
+      "source": "test/ret2win_renamed.c",
+      "challenge_type": "stack_buffer_overflow",
+      "compiler_flags": ["-O0", "-fno-stack-protector", "-no-pie", "-Wl,-z,relro", "-Wl,-z,noexecstack"],
+      "expected_strategy": "ret2win",
+      "expected_offset": 104,
+      "expected_symbols": ["get_shell", "__isoc99_scanf"],
+      "expected_protections": {"pie": false, "nx": true, "canary": false, "relro": "partial"},
+      "success_marker": "LOCAL_SUCCESS:test-ret2win-renamed"
+    },
+    {
+      "case_id": "mutated-ret2win-pie",
+      "split": "mutated",
+      "source": "mutated/ret2win_pie.c",
+      "challenge_type": "stack_buffer_overflow",
+      "compiler_flags": ["-O0", "-fno-stack-protector", "-fPIE", "-pie", "-Wl,-z,relro", "-Wl,-z,noexecstack"],
+      "expected_strategy": "ret2win",
+      "expected_offset": 88,
+      "expected_symbols": ["shell", "__isoc99_scanf"],
+      "expected_protections": {"pie": true, "nx": true, "canary": false, "relro": "full"},
+      "success_marker": "LOCAL_SUCCESS:mutated-ret2win-pie"
+    }
+  ]
+}

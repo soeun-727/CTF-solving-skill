@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+COPY http_session_probe.py /opt/ctf-tools/
+USER 65534:65534
+WORKDIR /workspace

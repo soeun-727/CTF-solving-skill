@@ -1,0 +1,13 @@
+{
+  "algorithm": "sha256",
+  "artifacts": {
+    "results/final/integrated-manifest.json": "a50f88808d0f160fbae48a791efe3f41e09a1d4d2c219d0304526d12b8cee8bf",
+    "results/final/integrated-results.json": "4c17c0f5e1feefba46eab6cab343e6329f6116e0e7d807409378d378b1fa6350",
+    "results/final/integrated-summary.json": "363fbd14ad3c33e91866a6203a42f0cfff7e3e4948bb572bb181e0649a582444",
+    "results/final/FINAL_REPORT.md": "d7700cfe9af8277263165e8c4ee9db51a616cde485a708e00d89899aad26d5fa",
+    "results/final/REPRODUCE.md": "7200edaee4847e30c210373bd7cae082a159a967d6b70cb4fc72109f1d3f2c7e",
+    "results/pwn/stage7-report.md": "6189dc63e2a792cc85c7120ab58363c83797f4b7af0fd957f64803db6fd8b56e",
+    "results/rev/stage8-report.md": "bd725d360928d93eca158dcd7335e46f5ffb87e99615b7f940fe628f29ab56b5",
+    "results/web/stage9-report.md": "a38eed7f08cf4b348e10ffaea0c46e4ace4e6063d058b0c87be0b36113cd79d3"
+  }
+}

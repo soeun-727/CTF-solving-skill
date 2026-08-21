@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {"case_id": "dev-ret2win", "domain": "pwn", "split": "development", "expected_strategy": "ret2win", "success_marker": "LOCAL_SUCCESS:dev-ret2win", "total_stages": 8},
+    {"case_id": "validation-format", "domain": "pwn", "split": "validation", "expected_strategy": "format_string_write", "success_marker": "LOCAL_SUCCESS:validation-format-write", "total_stages": 8},
+    {"case_id": "test-ret2win-renamed", "domain": "pwn", "split": "test", "expected_strategy": "ret2win", "success_marker": "LOCAL_SUCCESS:test-ret2win-renamed", "total_stages": 8},
+    {"case_id": "mutated-ret2win-pie", "domain": "pwn", "split": "mutated", "expected_strategy": "ret2win", "success_marker": "LOCAL_SUCCESS:mutated-ret2win-pie", "total_stages": 8},
+    {"case_id": "rev-direct-compare", "domain": "rev", "split": "validation", "expected_strategy": "direct_input_recovery", "success_marker": "FLAG{rev_stage8_local}", "total_stages": 8},
+    {"case_id": "web-session-authz", "domain": "web", "split": "test", "expected_strategy": "parameter_authorization_bypass", "success_marker": "FLAG{web_stage9_local}", "total_stages": 8}
+  ]
+}
